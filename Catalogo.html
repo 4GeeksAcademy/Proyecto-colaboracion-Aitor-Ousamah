@@ -60,20 +60,44 @@
           <p class="mt-5 max-w-xl leading-7 text-stone-600">Una selección de inspiración francesa para acompañarte cada día. Nuestro catálogo estará disponible próximamente.</p>
         </header>
 
-        <div class="mt-10 grid gap-10 lg:grid-cols-[16rem_1fr] lg:gap-16">
-          <aside aria-labelledby="filtros-title" class="border-b border-stone-200 pb-8 lg:border-b-0 lg:pb-0">
+        <section aria-labelledby="filtros-title" class="mt-10 border border-stone-200 bg-stone-100 p-5 sm:p-8">
+          <div class="flex flex-wrap items-baseline justify-between gap-2">
             <h2 id="filtros-title" class="text-xs font-semibold tracking-[0.15em] uppercase">Filtros</h2>
-            <p class="mt-4 text-sm leading-6 text-stone-600">Los filtros estarán disponibles próximamente.</p>
-          </aside>
+            <p id="filtros-notice" class="text-sm text-stone-600">Los filtros estarán disponibles próximamente.</p>
+          </div>
+          <form aria-labelledby="filtros-title" aria-describedby="filtros-notice" class="mt-6">
+            <fieldset disabled class="grid gap-5 sm:grid-cols-2">
+              <div>
+                <label for="categoria" class="mb-2 block text-sm font-medium">Categoría</label>
+                <select id="categoria" name="categoria" class="w-full cursor-not-allowed border border-stone-300 bg-white px-4 py-3 text-sm text-stone-600">
+                  <option value="">Todas las categorías</option>
+                  <option value="calzado">Calzado</option>
+                  <option value="camisas">Camisas</option>
+                  <option value="pantalones">Pantalones</option>
+                  <option value="accesorios">Accesorios</option>
+                </select>
+              </div>
+              <div>
+                <label for="talla" class="mb-2 block text-sm font-medium">Talla</label>
+                <select id="talla" name="talla" class="w-full cursor-not-allowed border border-stone-300 bg-white px-4 py-3 text-sm text-stone-600">
+                  <option value="">Todas las tallas</option>
+                  <option value="s">S</option>
+                  <option value="m">M</option>
+                  <option value="l">L</option>
+                  <option value="xl">XL</option>
+                </select>
+              </div>
+            </fieldset>
+          </form>
+        </section>
 
-          <section aria-labelledby="productos-title">
-            <div class="flex flex-wrap items-end justify-between gap-4 border-b border-stone-300 pb-5">
-              <h2 id="productos-title" class="font-serif text-3xl sm:text-4xl">Productos</h2>
-              <p class="text-sm text-stone-600">Próximamente</p>
-            </div>
-            <p class="mt-8 leading-7 text-stone-600">Estamos preparando nuestra selección de prendas.</p>
-          </section>
-        </div>
+        <section aria-labelledby="productos-title" class="mt-12">
+          <div class="flex flex-wrap items-end justify-between gap-4 border-b border-stone-300 pb-5">
+            <h2 id="productos-title" class="font-serif text-3xl sm:text-4xl">Productos</h2>
+            <p class="text-sm text-stone-600">Próximamente</p>
+          </div>
+          <p class="mt-8 leading-7 text-stone-600">Estamos preparando nuestra selección de prendas.</p>
+        </section>
       </div>
     </main>
 
