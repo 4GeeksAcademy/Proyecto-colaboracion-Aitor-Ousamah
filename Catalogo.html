@@ -1,0 +1,327 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Catálogo de moda francesa | Maison Atelier</title>
+    <meta name="description" content="Descubre el catálogo de ejemplo de Maison Atelier: blusas, chaquetas, faldas y jerséis de inspiración francesa.">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body class="bg-stone-50 font-sans text-stone-900 antialiased">
+    <a href="#contenido" class="sr-only focus:not-sr-only focus:absolute focus:z-50 focus:bg-white focus:px-4 focus:py-3 focus:text-stone-900">
+      Saltar al contenido
+    </a>
+
+    <header class="border-b border-stone-200 bg-stone-50">
+      <div class="mx-auto max-w-7xl px-5 sm:px-8 lg:px-12">
+        <div class="flex flex-wrap items-center justify-between gap-x-6 gap-y-4 py-6">
+          <a href="/" class="shrink-0 text-lg font-semibold tracking-[0.2em] uppercase" aria-label="Maison Atelier, inicio">
+            Maison Atelier<span class="text-amber-800">.</span>
+          </a>
+
+          <form role="search" class="order-3 flex w-full items-center border-b border-stone-300 pb-2 sm:order-none sm:max-w-xs sm:flex-1" aria-describedby="search-notice">
+            <label for="search" class="sr-only">Buscar prendas</label>
+            <input id="search" name="q" type="search" placeholder="Buscar prendas" disabled class="w-full bg-transparent text-sm text-stone-600 placeholder:text-stone-500 disabled:cursor-not-allowed">
+            <button type="submit" disabled aria-label="Buscar" class="ml-3 text-stone-500 disabled:cursor-not-allowed">
+              <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" class="h-5 w-5">
+                <circle cx="11" cy="11" r="7"></circle>
+                <path d="m16 16 4 4"></path>
+              </svg>
+            </button>
+            <span id="search-notice" class="sr-only">La búsqueda estará disponible próximamente.</span>
+          </form>
+
+          <details class="relative">
+            <summary class="cursor-pointer list-none text-sm font-medium underline-offset-4 hover:underline focus-visible:outline-2 focus-visible:outline-offset-4">
+              Mi cuenta <span aria-hidden="true">⌄</span>
+            </summary>
+            <div class="absolute right-0 z-10 mt-4 w-56 border border-stone-200 bg-white p-4 text-sm leading-6 text-stone-600 shadow-lg">
+              El acceso a tu cuenta estará disponible próximamente.
+            </div>
+          </details>
+        </div>
+
+        <nav aria-label="Navegación principal" class="border-t border-stone-200">
+          <ul class="flex flex-wrap gap-x-7 gap-y-4 py-4 text-xs font-medium tracking-[0.12em] uppercase sm:gap-x-10">
+            <li><a href="/index.html#inicio" class="underline-offset-8 hover:underline focus-visible:outline-2 focus-visible:outline-offset-4">Inicio</a></li>
+            <li><a href="/Catalogo.html" class="underline underline-offset-8 focus-visible:outline-2 focus-visible:outline-offset-4" aria-current="page">Catálogo</a></li>
+            <li><a href="/index.html#novedades" class="underline-offset-8 hover:underline focus-visible:outline-2 focus-visible:outline-offset-4">Nuevos lanzamientos</a></li>
+            <li><a href="/index.html#mas-vendidos" class="underline-offset-8 hover:underline focus-visible:outline-2 focus-visible:outline-offset-4">Más vendidos</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="contenido">
+      <div class="mx-auto max-w-7xl px-5 py-12 sm:px-8 sm:py-16 lg:px-12">
+        <header class="border-b border-stone-300 pb-8">
+          <p class="mb-3 text-xs font-semibold tracking-[0.2em] text-amber-900 uppercase">Maison Atelier</p>
+          <h1 class="font-serif text-5xl tracking-tight sm:text-6xl">Catálogo de moda francesa</h1>
+          <p class="mt-5 max-w-xl leading-7 text-stone-600">Una selección de inspiración francesa para acompañarte cada día.</p>
+        </header>
+
+        <section aria-labelledby="filtros-title" class="mt-10 border border-stone-200 bg-stone-100 p-5 sm:p-8">
+          <div class="flex flex-wrap items-baseline justify-between gap-2">
+            <h2 id="filtros-title" class="text-xs font-semibold tracking-[0.15em] uppercase">Filtros</h2>
+            <p id="filtros-notice" class="text-sm text-stone-600">Los filtros estarán disponibles próximamente.</p>
+          </div>
+          <form aria-labelledby="filtros-title" aria-describedby="filtros-notice" class="mt-6">
+            <fieldset disabled class="grid gap-5 sm:grid-cols-2">
+              <legend class="sr-only">Filtrar productos</legend>
+              <div>
+                <label for="categoria" class="mb-2 block text-sm font-medium">Categoría</label>
+                <select id="categoria" name="categoria" class="w-full cursor-not-allowed border border-stone-300 bg-white px-4 py-3 text-sm text-stone-600">
+                  <option value="">Todas las categorías</option>
+                  <option value="calzado">Calzado</option>
+                  <option value="camisas">Camisas</option>
+                  <option value="pantalones">Pantalones</option>
+                  <option value="accesorios">Accesorios</option>
+                </select>
+              </div>
+              <div>
+                <label for="talla" class="mb-2 block text-sm font-medium">Talla</label>
+                <select id="talla" name="talla" class="w-full cursor-not-allowed border border-stone-300 bg-white px-4 py-3 text-sm text-stone-600">
+                  <option value="">Todas las tallas</option>
+                  <option value="s">S</option>
+                  <option value="m">M</option>
+                  <option value="l">L</option>
+                  <option value="xl">XL</option>
+                </select>
+              </div>
+            </fieldset>
+          </form>
+        </section>
+
+        <section aria-labelledby="productos-title" class="mt-12">
+          <div class="flex flex-wrap items-end justify-between gap-4 border-b border-stone-300 pb-5">
+            <h2 id="productos-title" class="font-serif text-3xl sm:text-4xl">Productos</h2>
+            <p class="text-sm text-stone-600">Productos y precios de ejemplo</p>
+          </div>
+          <p class="mt-6 text-sm leading-6 text-stone-600">Las ilustraciones son imágenes de referencia para este catálogo de ejemplo.</p>
+          <ul class="mt-8 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
+            <li>
+              <article class="h-full overflow-hidden border border-stone-200 bg-white">
+                <img src="images/blusa.svg" alt="Ilustración de referencia de una blusa color marfil" width="400" height="500" loading="lazy" class="aspect-[4/5] w-full object-cover">
+                <div class="p-5">
+                  <h3 class="font-serif text-2xl"><a href="/producto.html" class="underline-offset-4 hover:underline focus-visible:outline-2 focus-visible:outline-offset-4">Blusa Camille</a></h3>
+                  <p class="mt-3 font-medium"><data value="79">79 €</data></p>
+                </div>
+              </article>
+            </li>
+            <li>
+              <article class="h-full overflow-hidden border border-stone-200 bg-white">
+                <img src="images/chaqueta.svg" alt="Ilustración de referencia de una chaqueta color arena" width="400" height="500" loading="lazy" class="aspect-[4/5] w-full object-cover">
+                <div class="p-5">
+                  <h3 class="font-serif text-2xl">Chaqueta Léonie</h3>
+                  <p class="mt-3 font-medium"><data value="129">129 €</data></p>
+                </div>
+              </article>
+            </li>
+            <li>
+              <article class="h-full overflow-hidden border border-stone-200 bg-white">
+                <img src="images/falda.svg" alt="Ilustración de referencia de una falda color terracota" width="400" height="500" loading="lazy" class="aspect-[4/5] w-full object-cover">
+                <div class="p-5">
+                  <h3 class="font-serif text-2xl">Falda Margot</h3>
+                  <p class="mt-3 font-medium"><data value="89">89 €</data></p>
+                </div>
+              </article>
+            </li>
+            <li>
+              <article class="h-full overflow-hidden border border-stone-200 bg-white">
+                <img src="images/jersey.svg" alt="Ilustración de referencia de un jersey color gris piedra" width="400" height="500" loading="lazy" class="aspect-[4/5] w-full object-cover">
+                <div class="p-5">
+                  <h3 class="font-serif text-2xl">Jersey Juliette</h3>
+                  <p class="mt-3 font-medium"><data value="95">95 €</data></p>
+                </div>
+              </article>
+            </li>
+            <li>
+              <article class="h-full overflow-hidden border border-stone-200 bg-white">
+                <img src="images/blusa.svg" alt="Ilustración de referencia de una blusa color marfil" width="400" height="500" loading="lazy" class="aspect-[4/5] w-full object-cover">
+                <div class="p-5">
+                  <h3 class="font-serif text-2xl">Blusa Adèle</h3>
+                  <p class="mt-3 font-medium"><data value="75">75 €</data></p>
+                </div>
+              </article>
+            </li>
+            <li>
+              <article class="h-full overflow-hidden border border-stone-200 bg-white">
+                <img src="images/chaqueta.svg" alt="Ilustración de referencia de una chaqueta color arena" width="400" height="500" loading="lazy" class="aspect-[4/5] w-full object-cover">
+                <div class="p-5">
+                  <h3 class="font-serif text-2xl">Chaqueta Chloé</h3>
+                  <p class="mt-3 font-medium"><data value="139">139 €</data></p>
+                </div>
+              </article>
+            </li>
+            <li>
+              <article class="h-full overflow-hidden border border-stone-200 bg-white">
+                <img src="images/falda.svg" alt="Ilustración de referencia de una falda color terracota" width="400" height="500" loading="lazy" class="aspect-[4/5] w-full object-cover">
+                <div class="p-5">
+                  <h3 class="font-serif text-2xl">Falda Louise</h3>
+                  <p class="mt-3 font-medium"><data value="85">85 €</data></p>
+                </div>
+              </article>
+            </li>
+            <li>
+              <article class="h-full overflow-hidden border border-stone-200 bg-white">
+                <img src="images/jersey.svg" alt="Ilustración de referencia de un jersey color gris piedra" width="400" height="500" loading="lazy" class="aspect-[4/5] w-full object-cover">
+                <div class="p-5">
+                  <h3 class="font-serif text-2xl">Jersey Céleste</h3>
+                  <p class="mt-3 font-medium"><data value="99">99 €</data></p>
+                </div>
+              </article>
+            </li>
+            <li>
+              <article class="h-full overflow-hidden border border-stone-200 bg-white">
+                <img src="images/blusa.svg" alt="Ilustración de referencia de una blusa color marfil" width="400" height="500" loading="lazy" class="aspect-[4/5] w-full object-cover">
+                <div class="p-5">
+                  <h3 class="font-serif text-2xl">Blusa Manon</h3>
+                  <p class="mt-3 font-medium"><data value="82">82 €</data></p>
+                </div>
+              </article>
+            </li>
+            <li>
+              <article class="h-full overflow-hidden border border-stone-200 bg-white">
+                <img src="images/chaqueta.svg" alt="Ilustración de referencia de una chaqueta color arena" width="400" height="500" loading="lazy" class="aspect-[4/5] w-full object-cover">
+                <div class="p-5">
+                  <h3 class="font-serif text-2xl">Chaqueta Élise</h3>
+                  <p class="mt-3 font-medium"><data value="145">145 €</data></p>
+                </div>
+              </article>
+            </li>
+            <li>
+              <article class="h-full overflow-hidden border border-stone-200 bg-white">
+                <img src="images/falda.svg" alt="Ilustración de referencia de una falda color terracota" width="400" height="500" loading="lazy" class="aspect-[4/5] w-full object-cover">
+                <div class="p-5">
+                  <h3 class="font-serif text-2xl">Falda Noémie</h3>
+                  <p class="mt-3 font-medium"><data value="92">92 €</data></p>
+                </div>
+              </article>
+            </li>
+            <li>
+              <article class="h-full overflow-hidden border border-stone-200 bg-white">
+                <img src="images/jersey.svg" alt="Ilustración de referencia de un jersey color gris piedra" width="400" height="500" loading="lazy" class="aspect-[4/5] w-full object-cover">
+                <div class="p-5">
+                  <h3 class="font-serif text-2xl">Jersey Inès</h3>
+                  <p class="mt-3 font-medium"><data value="105">105 €</data></p>
+                </div>
+              </article>
+            </li>
+            <li>
+              <article class="h-full overflow-hidden border border-stone-200 bg-white">
+                <img src="images/blusa.svg" alt="Ilustración de referencia de una blusa color marfil" width="400" height="500" loading="lazy" class="aspect-[4/5] w-full object-cover">
+                <div class="p-5">
+                  <h3 class="font-serif text-2xl">Blusa Claire</h3>
+                  <p class="mt-3 font-medium"><data value="85">85 €</data></p>
+                </div>
+              </article>
+            </li>
+            <li>
+              <article class="h-full overflow-hidden border border-stone-200 bg-white">
+                <img src="images/chaqueta.svg" alt="Ilustración de referencia de una chaqueta color arena" width="400" height="500" loading="lazy" class="aspect-[4/5] w-full object-cover">
+                <div class="p-5">
+                  <h3 class="font-serif text-2xl">Chaqueta Solène</h3>
+                  <p class="mt-3 font-medium"><data value="135">135 €</data></p>
+                </div>
+              </article>
+            </li>
+            <li>
+              <article class="h-full overflow-hidden border border-stone-200 bg-white">
+                <img src="images/falda.svg" alt="Ilustración de referencia de una falda color terracota" width="400" height="500" loading="lazy" class="aspect-[4/5] w-full object-cover">
+                <div class="p-5">
+                  <h3 class="font-serif text-2xl">Falda Maëlle</h3>
+                  <p class="mt-3 font-medium"><data value="95">95 €</data></p>
+                </div>
+              </article>
+            </li>
+            <li>
+              <article class="h-full overflow-hidden border border-stone-200 bg-white">
+                <img src="images/jersey.svg" alt="Ilustración de referencia de un jersey color gris piedra" width="400" height="500" loading="lazy" class="aspect-[4/5] w-full object-cover">
+                <div class="p-5">
+                  <h3 class="font-serif text-2xl">Jersey Pauline</h3>
+                  <p class="mt-3 font-medium"><data value="98">98 €</data></p>
+                </div>
+              </article>
+            </li>
+            <li>
+              <article class="h-full overflow-hidden border border-stone-200 bg-white">
+                <img src="images/blusa.svg" alt="Ilustración de referencia de una blusa color marfil" width="400" height="500" loading="lazy" class="aspect-[4/5] w-full object-cover">
+                <div class="p-5">
+                  <h3 class="font-serif text-2xl">Blusa Lucie</h3>
+                  <p class="mt-3 font-medium"><data value="76">76 €</data></p>
+                </div>
+              </article>
+            </li>
+            <li>
+              <article class="h-full overflow-hidden border border-stone-200 bg-white">
+                <img src="images/chaqueta.svg" alt="Ilustración de referencia de una chaqueta color arena" width="400" height="500" loading="lazy" class="aspect-[4/5] w-full object-cover">
+                <div class="p-5">
+                  <h3 class="font-serif text-2xl">Chaqueta Anaïs</h3>
+                  <p class="mt-3 font-medium"><data value="149">149 €</data></p>
+                </div>
+              </article>
+            </li>
+            <li>
+              <article class="h-full overflow-hidden border border-stone-200 bg-white">
+                <img src="images/falda.svg" alt="Ilustración de referencia de una falda color terracota" width="400" height="500" loading="lazy" class="aspect-[4/5] w-full object-cover">
+                <div class="p-5">
+                  <h3 class="font-serif text-2xl">Falda Aline</h3>
+                  <p class="mt-3 font-medium"><data value="88">88 €</data></p>
+                </div>
+              </article>
+            </li>
+            <li>
+              <article class="h-full overflow-hidden border border-stone-200 bg-white">
+                <img src="images/jersey.svg" alt="Ilustración de referencia de un jersey color gris piedra" width="400" height="500" loading="lazy" class="aspect-[4/5] w-full object-cover">
+                <div class="p-5">
+                  <h3 class="font-serif text-2xl">Jersey Rose</h3>
+                  <p class="mt-3 font-medium"><data value="102">102 €</data></p>
+                </div>
+              </article>
+            </li>
+          </ul>
+        </section>
+      </div>
+    </main>
+
+    <footer class="bg-stone-900 text-stone-100">
+      <div class="mx-auto max-w-7xl px-5 py-12 sm:px-8 lg:px-12">
+        <div class="grid gap-10 sm:grid-cols-2 lg:grid-cols-4">
+          <div>
+            <p class="text-lg font-semibold tracking-[0.2em] uppercase">Maison Atelier<span class="text-amber-500">.</span></p>
+            <p class="mt-3 text-sm text-stone-400">Moda francesa para cada día.</p>
+          </div>
+
+          <nav aria-labelledby="footer-categorias">
+            <h2 id="footer-categorias" class="text-xs font-semibold tracking-[0.15em] uppercase">Categorías</h2>
+            <ul class="mt-5 space-y-3 text-sm text-stone-300">
+              <li><a href="/categorias/calzado/" class="underline-offset-4 hover:text-white hover:underline focus-visible:outline-2 focus-visible:outline-offset-4">Calzado</a></li>
+              <li><a href="/categorias/camisas/" class="underline-offset-4 hover:text-white hover:underline focus-visible:outline-2 focus-visible:outline-offset-4">Camisas</a></li>
+              <li><a href="/categorias/pantalones/" class="underline-offset-4 hover:text-white hover:underline focus-visible:outline-2 focus-visible:outline-offset-4">Pantalones</a></li>
+              <li><a href="/categorias/accesorios/" class="underline-offset-4 hover:text-white hover:underline focus-visible:outline-2 focus-visible:outline-offset-4">Accesorios</a></li>
+            </ul>
+          </nav>
+
+          <nav aria-labelledby="footer-legal">
+            <h2 id="footer-legal" class="text-xs font-semibold tracking-[0.15em] uppercase">Legal</h2>
+            <ul class="mt-5 space-y-3 text-sm text-stone-300">
+              <li><a href="/terminos-y-condiciones/" class="underline-offset-4 hover:text-white hover:underline focus-visible:outline-2 focus-visible:outline-offset-4">Términos y condiciones</a></li>
+              <li><a href="/politica-de-privacidad/" class="underline-offset-4 hover:text-white hover:underline focus-visible:outline-2 focus-visible:outline-offset-4">Política de privacidad</a></li>
+              <li><a href="/sobre-la-marca/" class="underline-offset-4 hover:text-white hover:underline focus-visible:outline-2 focus-visible:outline-offset-4">Sobre la marca</a></li>
+            </ul>
+          </nav>
+
+          <div>
+            <h2 class="text-xs font-semibold tracking-[0.15em] uppercase">Contacto</h2>
+            <address class="mt-5 space-y-3 text-sm not-italic text-stone-300">
+              <p>Correo electrónico: pendiente de confirmar</p>
+              <p>Teléfono: pendiente de confirmar</p>
+              <p>Dirección: pendiente de confirmar</p>
+            </address>
+          </div>
+        </div>
+        <p class="mt-12 border-t border-stone-700 pt-6 text-sm text-stone-400">&copy; 2026 Maison Atelier. Todos los derechos reservados.</p>
+      </div>
+    </footer>
+  </body>
+</html>
