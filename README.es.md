@@ -45,6 +45,8 @@ Las clases de la Home, `Catalogo.html` y `producto.html` se incluyen en la compi
 
 El bloque `<footer>` de `index.html` se puede copiar a las demás páginas. Sus enlaces usan rutas desde la raíz y apuntan a páginas previstas que aún no existen; los datos de contacto están pendientes de confirmar.
 
+La Home y la ficha de producto incluyen datos estructurados JSON-LD. La ficha no declara una oferta porque el producto y su precio son de ejemplo; actualiza sus datos estructurados cuando haya información real.
+
 
 ## Agradecimientos
 
