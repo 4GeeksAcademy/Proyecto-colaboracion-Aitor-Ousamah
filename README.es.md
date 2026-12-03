@@ -34,6 +34,13 @@ $ pip3 install flask && python3 server.py
 </head>
 ```
 
+La página de inicio utiliza CSS compilado de Tailwind, sin JavaScript en el navegador. Instala las dependencias de desarrollo y, tras modificar sus clases, regenera `styles.css` con Node.js:
+
+```bash
+npm install
+npm run build:css
+```
+
 
 ## Agradecimientos
 
