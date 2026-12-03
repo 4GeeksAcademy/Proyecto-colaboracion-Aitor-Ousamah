@@ -41,7 +41,7 @@ npm install
 npm run build:css
 ```
 
-Las clases de la Home y `Catalogo.html` se incluyen en la compilación mediante `tailwind.css`. Añade allí cada página nueva para que sus clases también se generen.
+Las clases de la Home, `Catalogo.html` y `producto.html` se incluyen en la compilación mediante `tailwind.css`. Añade allí cada página nueva para que sus clases también se generen.
 
 El bloque `<footer>` de `index.html` se puede copiar a las demás páginas. Sus enlaces usan rutas desde la raíz y apuntan a páginas previstas que aún no existen; los datos de contacto están pendientes de confirmar.
 
